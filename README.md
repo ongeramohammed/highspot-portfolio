@@ -1,3 +1,3 @@
-# Highspot Portfolio
+# Highspot company portfolio
 
-Client-facing Highspot Company portfolio hosted with GitHub Pages.
+Client-facing Highspot company portfolio hosted with GitHub Pages.
