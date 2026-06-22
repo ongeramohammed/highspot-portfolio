@@ -17,7 +17,7 @@
       <div class="quote-field full"><label for="quoteDescription">Description of the service you need a quote for</label><textarea id="quoteDescription" name="description" placeholder="Example: I need a business website, logo, flyer, or full brand portfolio..." required></textarea></div>
     </div>
     <button class="quote-submit" type="submit">Submit Quote Request</button>
-    <div class="quote-help">After submission, the quote request is directed to Highspot Company by email at atimohah8@gmail.com.</div>
+    <div class="quote-help">Submits directly through WhatsApp to 0722 481 199.</div>
   </form>
 </section></div></div>
 <main id="portfolio" class="wrap"><div class="section-title"><b>Highspot Company Portfolio</b><h2>Completed Website Projects</h2></div><section class="grid"><article class="card">
@@ -172,9 +172,8 @@ document.addEventListener('DOMContentLoaded',function(){
     var phone=document.getElementById('quotePhone').value.trim();
     var desc=document.getElementById('quoteDescription').value.trim();
     if(!name||!email||!phone||!desc){alert('Please fill in all fields.');return;}
-    var subject=encodeURIComponent('Highspot Company Quote Request - '+name);
-    var body=encodeURIComponent('Highspot Company Quote Request\n\nName: '+name+'\nEmail: '+email+'\nPhone: '+phone+'\n\nService Description:\n'+desc);
-    window.location.href='mailto:atimohah8@gmail.com?subject='+subject+'&body='+body;
+    var msg='Highspot Company Quote Request%0A%0AName: '+encodeURIComponent(name)+'%0AEmail: '+encodeURIComponent(email)+'%0APhone: '+encodeURIComponent(phone)+'%0A%0AService Description:%0A'+encodeURIComponent(desc);
+    window.open('https://wa.me/254722481199?text='+msg,'_blank');
   });}
 });
 
